@@ -1,0 +1,4 @@
+ALTER TABLE "stake_position" ADD COLUMN "transaction_id" text NOT NULL;--> statement-breakpoint
+ALTER TABLE "withdrawal_request" ADD COLUMN "transaction_id" text NOT NULL;--> statement-breakpoint
+ALTER TABLE "stake_position" ADD CONSTRAINT "stake_position_transaction_id_transaction_id_fk" FOREIGN KEY ("transaction_id") REFERENCES "public"."transaction"("id") ON DELETE no action ON UPDATE no action;--> statement-breakpoint
+ALTER TABLE "withdrawal_request" ADD CONSTRAINT "withdrawal_request_transaction_id_transaction_id_fk" FOREIGN KEY ("transaction_id") REFERENCES "public"."transaction"("id") ON DELETE no action ON UPDATE no action;

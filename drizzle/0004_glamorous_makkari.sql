@@ -1,0 +1,1 @@
+ALTER TYPE "public"."stake_status" ADD VALUE 'pending' BEFORE 'active';

@@ -1,0 +1,10 @@
+[
+	{ "type": "send", "percent": "0.50", "minUSD": "0.50", "maxUSD": "50.00", "enabled": true },
+	{ "type": "swap", "percent": "1.00", "minUSD": "1.00", "maxUSD": "100.00", "enabled": true },
+	{ "type": "buy", "percent": "1.50", "minUSD": "1.00", "maxUSD": "100.00", "enabled": true },
+	{ "type": "withdraw", "percent": "0.50", "minUSD": "1.00", "maxUSD": "25.00", "enabled": true },
+	{ "type": "stake", "percent": "0", "minUSD": "0", "maxUSD": "0", "enabled": false },
+	{ "type": "unstake", "percent": "0", "minUSD": "0", "maxUSD": "0", "enabled": false },
+	{ "type": "deposit", "percent": "0", "minUSD": "0", "maxUSD": "0", "enabled": false },
+	{ "type": "receive", "percent": "0", "minUSD": "0", "maxUSD": "0", "enabled": false }
+]

@@ -1,0 +1,1 @@
+ALTER TABLE "kyc_record" ADD COLUMN "doc_bank_statement" "doc_status" DEFAULT 'not-uploaded' NOT NULL;

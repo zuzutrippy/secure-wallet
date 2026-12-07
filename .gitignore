@@ -1,0 +1,35 @@
+node_modules
+
+# Output
+.output
+.vercel
+.netlify
+.wrangler
+/.svelte-kit
+/build
+.vscode
+src/routes/_context/*
+src/routes/_context
+scripts/*
+scripts
+_style-map
+_style-map/*
+_context
+_context/*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Uploaded documents
+uploads/
+
+# Env
+.env
+.env.*
+!.env.example
+!.env.test
+
+# Vite
+vite.config.js.timestamp-*
+vite.config.ts.timestamp-*
